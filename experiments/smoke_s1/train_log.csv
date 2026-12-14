@@ -1,0 +1,2 @@
+epoch,train_loss,valid_pos_f1,valid_neg_f1,valid_macro_f1,seconds
+1,0.688409475179819,0.0,88.57938718662952,44.28969359331476,5.2

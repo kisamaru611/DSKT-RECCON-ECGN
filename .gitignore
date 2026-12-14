@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+emo_embeddings/
+save_dicts/

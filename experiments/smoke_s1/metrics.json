@@ -1,0 +1,29 @@
+{
+  "dd_valid": {
+    "pos_f1": 0.0,
+    "neg_f1": 88.57938718662952,
+    "macro_f1": 44.28969359331476,
+    "pos_precision": 0.0,
+    "pos_recall": 0.0,
+    "n_pairs": 200,
+    "n_pos": 41
+  },
+  "dd_test": {
+    "pos_f1": 4.0,
+    "neg_f1": 86.28571428571429,
+    "macro_f1": 45.142857142857146,
+    "pos_precision": 100.0,
+    "pos_recall": 2.0408163265306123,
+    "n_pairs": 200,
+    "n_pos": 49
+  },
+  "ie_test": {
+    "pos_f1": 0.0,
+    "neg_f1": 93.89920424403184,
+    "macro_f1": 46.94960212201592,
+    "pos_precision": 0.0,
+    "pos_recall": 0.0,
+    "n_pairs": 200,
+    "n_pos": 23
+  }
+}

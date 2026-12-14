@@ -1,0 +1,27 @@
+{
+  "model_name": "roberta-base",
+  "run_name": "smoke",
+  "context": "full",
+  "seed": 1,
+  "lr": 1e-05,
+  "batch_size": 16,
+  "epochs": 1,
+  "patience": 3,
+  "warmup_ratio": 0.06,
+  "weight_decay": 0.01,
+  "max_len": 512,
+  "max_words": 100,
+  "pos_weight": 1.0,
+  "fp16": true,
+  "no_ie": false,
+  "limit": 200,
+  "out_root": "experiments",
+  "n_params": 124647170,
+  "device": "cuda",
+  "n_examples": {
+    "dd_train": 200,
+    "dd_valid": 200,
+    "dd_test": 200,
+    "ie_test": 200
+  }
+}

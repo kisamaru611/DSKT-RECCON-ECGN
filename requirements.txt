@@ -1,0 +1,6 @@
+torch>=2.0
+transformers
+torch_geometric
+scikit-learn
+numpy
+tqdm

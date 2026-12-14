@@ -1,0 +1,77 @@
+Namespace(no_cuda=False, lr=1e-05, bert_path='FacebookAI/roberta-base', accumulate_step=1, weight_decay=0.01, batch_size=8, epochs=15, num_attention_heads=1, save=True, model_size='base', fp16=True, dropout=0.1, pad_value=1, wp=2, wf=2, n_layers=2, use_bn=False, seeds='1')
+Running on GPU
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 2625.04it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+DailyDialog RECCON Model.
+  0%|          | 0/834 [00:00<?, ?it/s]100%|██████████| 834/834 [00:00<00:00, 37287.87it/s]
+  0%|          | 0/4562 [00:00<?, ?it/s][transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (513 > 512). Running this sequence through the model will result in indexing errors
+  8%|▊         | 349/4562 [00:00<00:01, 3468.23it/s] 15%|█▌        | 696/4562 [00:00<00:01, 3250.93it/s] 22%|██▏       | 1022/4562 [00:00<00:01, 3240.30it/s] 30%|██▉       | 1347/4562 [00:00<00:01, 3142.03it/s] 36%|███▋      | 1662/4562 [00:00<00:00, 3063.31it/s] 43%|████▎     | 1969/4562 [00:00<00:00, 3050.29it/s] 50%|████▉     | 2275/4562 [00:00<00:00, 2996.50it/s] 57%|█████▋    | 2595/4562 [00:00<00:00, 3056.23it/s] 65%|██████▍   | 2953/4562 [00:00<00:00, 3214.64it/s] 72%|███████▏  | 3276/4562 [00:01<00:00, 3174.93it/s] 79%|███████▉  | 3604/4562 [00:01<00:00, 3205.35it/s] 86%|████████▌ | 3925/4562 [00:01<00:00, 3170.94it/s] 93%|█████████▎| 4253/4562 [00:01<00:00, 3187.43it/s]100%|██████████| 4562/4562 [00:01<00:00, 3149.64it/s]
+  0%|          | 0/47 [00:00<?, ?it/s]100%|██████████| 47/47 [00:00<00:00, 28569.90it/s]
+  0%|          | 0/200 [00:00<?, ?it/s]100%|██████████| 200/200 [00:00<00:00, 2989.41it/s]
+  0%|          | 0/225 [00:00<?, ?it/s]100%|██████████| 225/225 [00:00<00:00, 58074.98it/s]
+  0%|          | 0/1099 [00:00<?, ?it/s] 27%|██▋       | 301/1099 [00:00<00:00, 3007.06it/s] 55%|█████▍    | 602/1099 [00:00<00:00, 2787.52it/s] 81%|████████▏ | 893/1099 [00:00<00:00, 2839.49it/s]100%|██████████| 1099/1099 [00:00<00:00, 2891.58it/s]
+correct_ratio: 0.4918032786885246
+Best Model Saved!
+epoch: 1, train_loss: 0.4791, fscore: [59.58], valid_loss: 0.0, fscore: [63.35], test_loss: 0.0, fscore: [60.98], time: 215.37 sec
+correct_ratio: 0.6786885245901639
+Best Model Saved!
+epoch: 2, train_loss: 0.4089, fscore: [71.89], valid_loss: 0.0, fscore: [79.07], test_loss: 0.0, fscore: [75.54], time: 219.55 sec
+correct_ratio: 0.7065573770491803
+Best Model Saved!
+epoch: 3, train_loss: 0.3565, fscore: [77.55], valid_loss: 0.0, fscore: [81.36], test_loss: 0.0, fscore: [78.4], time: 220.94 sec
+correct_ratio: 0.7131147540983607
+Best Model Saved!
+epoch: 4, train_loss: 0.3282, fscore: [79.63], valid_loss: 0.0, fscore: [81.69], test_loss: 0.0, fscore: [79.44], time: 220.13 sec
+correct_ratio: 0.7344262295081967
+epoch: 5, train_loss: 0.2978, fscore: [82.05], valid_loss: 0.0, fscore: [81.43], test_loss: 0.0, fscore: [79.34], time: 221.89 sec
+correct_ratio: 0.7459016393442623
+Best Model Saved!
+epoch: 6, train_loss: 0.2794, fscore: [83.32], valid_loss: 0.0, fscore: [81.77], test_loss: 0.0, fscore: [79.13], time: 223.09 sec
+correct_ratio: 0.7278688524590164
+epoch: 7, train_loss: 0.2577, fscore: [84.71], valid_loss: 0.0, fscore: [79.53], test_loss: 0.0, fscore: [78.46], time: 220.89 sec
+correct_ratio: 0.739344262295082
+epoch: 8, train_loss: 0.242, fscore: [85.71], valid_loss: 0.0, fscore: [79.3], test_loss: 0.0, fscore: [78.42], time: 220.89 sec
+correct_ratio: 0.740983606557377
+epoch: 9, train_loss: 0.2239, fscore: [87.03], valid_loss: 0.0, fscore: [80.94], test_loss: 0.0, fscore: [79.55], time: 219.6 sec
+correct_ratio: 0.7360655737704918
+epoch: 10, train_loss: 0.2071, fscore: [88.23], valid_loss: 0.0, fscore: [81.51], test_loss: 0.0, fscore: [79.3], time: 218.94 sec
+correct_ratio: 0.7344262295081967
+epoch: 11, train_loss: 0.1977, fscore: [88.6], valid_loss: 0.0, fscore: [79.53], test_loss: 0.0, fscore: [78.31], time: 220.77 sec
+early stop.
+Test Scores:
+For RECCON-DD:
+F1@Best Valid Loss: [np.float64(60.98)]
+F1@Best Valid F1: [np.float64(79.13)]
+F1@Best Test F1: [np.float64(79.55)]
+              precision    recall  f1-score   support
+
+         neg     0.8841    0.9207    0.9020      5296
+         pos     0.7287    0.6384    0.6805      1767
+
+    accuracy                         0.8501      7063
+   macro avg     0.8064    0.7795    0.7913      7063
+weighted avg     0.8452    0.8501    0.8466      7063
+
+              precision    recall  f1-score   support
+
+         neg     0.8899    0.9141    0.9018      5296
+         pos     0.7197    0.6610    0.6891      1767
+
+    accuracy                         0.8508      7063
+   macro avg     0.8048    0.7875    0.7955      7063
+weighted avg     0.8473    0.8508    0.8486      7063
+
+fscore: 79.13(+-0.0)

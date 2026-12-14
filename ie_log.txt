@@ -1,0 +1,17 @@
+  0%|          | 0/225 [00:00<?, ?it/s]100%|██████████| 225/225 [00:00<00:00, 59074.70it/s]
+  0%|          | 0/1099 [00:00<?, ?it/s][transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (526 > 512). Running this sequence through the model will result in indexing errors
+ 27%|██▋       | 292/1099 [00:00<00:00, 2911.82it/s] 53%|█████▎    | 584/1099 [00:00<00:00, 2895.22it/s] 81%|████████  | 885/1099 [00:00<00:00, 2942.09it/s]100%|██████████| 1099/1099 [00:00<00:00, 2965.66it/s]
+  0%|          | 0/16 [00:00<?, ?it/s]  6%|▋         | 1/16 [00:00<00:00, 3956.89it/s]
+Traceback (most recent call last):
+  File "/kaggle/working/ECGN/eval_ie.py", line 22, in <module>
+    loaders = {s: DataLoader(DailyDialogRobertaDataset(s, tok), batch_size=1, collate_fn=collate_fn)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/kaggle/working/ECGN/dataloader.py", line 33, in __init__
+    self.data, self.labels, self.emotions, self.speakers = self.read(split, tokenizer)
+                                                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/ECGN/dataloader.py", line 37, in read
+    dialogs = get_new_input_data(split)
+  File "/kaggle/working/ECGN/get_data.py", line 47, in get_new_input_data
+    emo_label.append(ADVERB_TO_LABEL[adverb])
+                     ~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'frustrated'
