@@ -18,7 +18,7 @@ As illustrated in the above diagram, our ECGN framework includes four steps:
 ## Code
 **1) Download this GitHub**
 ```
-git clone https://github.com/Yu-Fangxu/ECGN.git
+!git clone https://github.com/kisamaru611/DSKT-RECCON-ECGN.git
 ```
 
 **2) Install dependencies**
@@ -26,9 +26,14 @@ git clone https://github.com/Yu-Fangxu/ECGN.git
 pip install -r requirements.txt
 ```
 
-**3) Run Command for ECGN**
+**3) Create embedding for emotion labels**
 ```
-bash run.sh
+!python emo_emb.py
+```
+
+**4) Run 4 seeds**
+```
+!python train.py --wp 2 --wf 2 --fp16 --n_layers 2 --weight_decay 0.01 --save --seeds 1,2,3,4 2>&1 | tee train_log_chinh_thuc.txt
 ```
 ## Citation
 ```
